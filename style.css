@@ -39,7 +39,7 @@ p{margin:0 0 1em}
 .btn-primary:hover{filter:brightness(1.08)}
 .btn-ghost{border-color:var(--line);color:var(--ink);background:var(--card)}
 .btn-sm{font-size:15px;padding:9px 16px}
-@media (max-width:720px){.top{position:static}.top .wrap{min-height:56px}.nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px;margin:0 -6px}.nav a{padding:6px 8px;font-size:14.5px}.top .btn-sm{display:none}}
+@media (max-width:720px){.top{position:static}.top .wrap{min-height:56px}.nav{width:100%;flex-wrap:wrap;gap:2px 2px;padding-bottom:8px;margin:0 -6px}.nav a{padding:6px 8px;font-size:14.5px}.top .btn-sm{display:none}}
 
 /* hero */
 .hero{padding:64px 0 40px}
